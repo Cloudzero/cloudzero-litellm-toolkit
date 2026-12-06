@@ -31,7 +31,7 @@ dependencies = [
     "connectorx>=0.3.0",
     "PyYAML>=6.0.0",
     "rich>=13.0.0",
-    "litellm>=1.103.1",
+    "litellm>=1.108.13",
 ]
 
 [project.urls]
