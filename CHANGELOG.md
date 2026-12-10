@@ -15,9 +15,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   stay on ll2cz 0.6.2, because pip honors `Requires-Python`.
 
 ### Security
-- Raised the litellm floor to `>=1.108.13`. This covers GHSA-jjhc-v7c2-5hh6 / CVE-2026-35030 and later
-  LiteLLM advisories, including CVE-2026-145671 to CVE-2026-145676 (GHSA-w4c7-34wj-hqm8 and five more).
-  The lock resolves litellm 1.108.13.
+- Raised the litellm floor to `>=1.112.2`. This covers GHSA-jjhc-v7c2-5hh6 / CVE-2026-35030 and later
+  LiteLLM advisories, including CVE-2026-145671 to CVE-2026-145676 (GHSA-w4c7-34wj-hqm8 and five more),
+  GHSA-w5h5-479w-p5hx / CVE-2026-93355 and GHSA-mr5r-2ffj-28wp. The lock resolves litellm 1.112.2.
 - Locked aiohttp 3.14.5, which fixes GHSA-jm3w-gw2p-xjfj and seven other high-severity advisories
   (fixed in 3.14.4).
 
